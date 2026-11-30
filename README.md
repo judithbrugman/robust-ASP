@@ -1,6 +1,6 @@
 [![INFORMS Journal on Computing Logo](https://INFORMSJoC.github.io/logos/INFORMS_Journal_on_Computing_Header.jpg)](https://pubsonline.informs.org/journal/ijoc)
 
-# Robust Appointment Scheduling for General Convex Uncertainty Sets
+# Robust Appointment Scheduling with General Convex Uncertainty Sets
 
 This archive is distributed in association with the [INFORMS Journal on
 Computing](https://pubsonline.informs.org/journal/ijoc) under the [MIT License](LICENSE).
@@ -24,7 +24,7 @@ Below is the BibTeX for citing this snapshot of the repository.
 @misc{BrugmanRobustASP2026,
   author =        {Brugman, Judith and den Hertog, Dick and van Leeuwaarden, Johan S. H.},
   publisher =     {INFORMS Journal on Computing},
-  title =         {{Robust Appointment Scheduling for General Convex Uncertainty Sets}},
+  title =         {{Robust Appointment Scheduling with General Convex Uncertainty Sets}},
   year =          {2026},
   doi =           {10.1287/ijoc.2025.1204.cd},
   url =           {https://github.com/INFORMSJoC/2025.1204},
