@@ -1,34 +1,23 @@
-[![INFORMS Journal on Computing Logo](https://INFORMSJoC.github.io/logos/INFORMS_Journal_on_Computing_Header.jpg)](https://pubsonline.informs.org/journal/ijoc)
-
 # Robust Appointment Scheduling with General Convex Uncertainty Sets
 
-This archive is distributed in association with the [INFORMS Journal on
-Computing](https://pubsonline.informs.org/journal/ijoc) under the [MIT License](LICENSE).
+This repository is distributed under the [MIT License](LICENSE).
 
 The software and data in this repository are a snapshot of the software and data
 that were used in the research reported on in the paper
-[Robust Appointment Scheduling for General Convex Uncertainty Sets](https://doi.org/10.1287/ijoc.2025.1204)
+[Robust Appointment Scheduling with General Convex Uncertainty Sets](https://optimization-online.org/?p=27791)
 by J. Brugman, D. den Hertog, and J.S.H. van Leeuwaarden.
 
 ## Cite
 
-To cite the contents of this repository, please cite both the paper and this repo, using their respective DOIs.
-
-https://doi.org/10.1287/ijoc.2025.1204
-
-https://doi.org/10.1287/ijoc.2025.1204.cd
-
-Below is the BibTeX for citing this snapshot of the repository.
+To cite the contents of this repository, please cite the paper:
 
 ```
-@misc{BrugmanRobustASP2026,
+@misc{BrugmanRobustASP2024,
   author =        {Brugman, Judith and den Hertog, Dick and van Leeuwaarden, Johan S. H.},
-  publisher =     {INFORMS Journal on Computing},
   title =         {{Robust Appointment Scheduling with General Convex Uncertainty Sets}},
-  year =          {2026},
-  doi =           {10.1287/ijoc.2025.1204.cd},
-  url =           {https://github.com/INFORMSJoC/2025.1204},
-  note =          {Available for download at https://github.com/INFORMSJoC/2025.1204},
+  year =          {2024},
+  howpublished =  {Preprint, Optimization Online},
+  url =           {https://optimization-online.org/?p=27791},
 }
 ```
 
@@ -52,41 +41,4 @@ MOSEK 10.0.27, and Gurobi 9.5.1. The results stored in `results/` were reproduce
 
 All code in this repository was written by the authors specifically for this project. The code relies on YALMIP and Gurobi, which are not included in this repository and must be installed separately under their own licenses.
 
-## Repository structure
-
-- `src/`: implementation of the optimization methods
-- `scripts/`: scripts for running the numerical experiments
-- `results/`: stored numerical results
-- `results/figures/`: figures of the paper 
-
-## Replicating
-
-The main scripts are:
-
-- `run_budget_base.m`: base instance with budget uncertainty (Section 5.2.1)
-- `run_ball_base.m`: base instance with ball uncertainty (Section 5.2.6)
-- `run_budget_scalability.m`: scalability experiment with budget uncertainty (Section 5.3, Figure 8)
-
-The scripts automatically add the `src/` directory to the MATLAB path and save their
-output in `results/`. For example, the base budget instance can be run from MATLAB using:
-
-```matlab
-run('scripts/run_budget_base.m')
-```
-
-The sensitivity analyses in the paper use the same code with different input parameters.
-
-## Results
-
-The `results/` directory contains MATLAB data files with the stored outputs of the
-three scripts, and `results/figures/` contains the figures of the paper. The stored scalability results cover N = 2, ..., 90 and contain the
-schedule, worst-case cost, and running time of each method; the full output can be
-regenerated with `run_budget_scalability.m`.
-
-Computation times may differ from those reported in the paper depending on hardware
-and software versions.
-
-## Support
-
-For questions about the code, please contact Judith Brugman
-(judithmbrugman@gmail.com).
+## Repository
